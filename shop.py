@@ -5,7 +5,7 @@ class Product:
     def __init__(self, sku, name, price):
         # Validate product information
         if not sku:
-            raise ValueError("SKU is required.")
+            raise ValueError("SKUs is required.")
 
         if not name:
             raise ValueError("Product name is required.")
