@@ -66,6 +66,9 @@ def add_tax(price, rate=0.2):
     # Calculate the final price including tax
     return price * (1 + rate)
 
+def low_stock(stock, threshold=5):
+    return [sku for sku, qty in stock.items() if qty < threshold]
+
 
 # Create sample products
 products = [
